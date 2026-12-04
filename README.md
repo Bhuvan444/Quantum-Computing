@@ -1,21 +1,16 @@
-
 # ⚛️ Quantum Computing Journey
 
 Welcome to my Quantum Computing learning journey!
 
-This repository documents my four-month Quantum Computing
-internship at GMR Institute of Technology (GMRIT),
-with training provided by TechBucks.
+This repository documents my four-month Quantum Computing internship at GMR Institute of Technology (GMRIT), with training provided by TechBucks.
 
-Through this repository, I will be documenting my daily
-learning, theoretical concepts, hands-on practicals,
-assignments and projects.
+Through this repository, I will be documenting my daily learning, theoretical concepts, hands-on practicals, assignments and projects.
 
 ## 🎯 Learning Objectives
 
 - Understand the fundamentals of Quantum Computing.
 - Explore quantum mechanics and mathematical foundations.
-- Learn quantum programming using Python and Qiskit.
+- Learn quantum programming using Python, Qiskit and OpenQASM.
 - Work with quantum simulators and real quantum hardware.
 - Explore quantum algorithms and their applications.
 - Develop practical projects using Quantum Computing.
@@ -23,7 +18,7 @@ assignments and projects.
 ## 📚 Training Curriculum
 
 - [x] 01. Introduction to Quantum Computing
-- [ ] 02. Mathematics for Quantum Computing
+- [x] 02. Mathematics for Quantum Computing
 - [ ] 03. Quantum Physics Fundamentals
 - [ ] 04. Qubits, Superposition and Entanglement
 - [ ] 05. Quantum Gates and Circuits
@@ -41,19 +36,51 @@ assignments and projects.
 - [ ] 17. Industry Applications and Research
 - [ ] 18. Capstone Project and Evaluation
 
+## 📊 Training Progress
+
+**Modules Completed:** 2 / 18
+
+**Curriculum Progress:** 11.11%
+
+`██░░░░░░░░░░░░░░░░` 11.11%
+
 ## 📅 Daily Learning Progress
 
 | Day | Date | Topic | Learning |
 |-----|------|-------|----------|
 | 01 | 03 Dec 2026 | Introduction to Quantum Computing | [View](./Day-01/) |
+| 02 | 04 Dec 2026 | Mathematics for Quantum Computing | [View](./Day-02/) |
+
+## 💻 Hands-on Practicals
+
+| Day | Practical | Resource |
+|-----|-----------|----------|
+| 02 | Mathematics using Python and NumPy | [Notebook](./Day-02/Mathematics%20for%20Quantum%20Computing.ipynb) |
+| 02 | First Quantum Program – Qubit Declaration | [Code](./Day-02/01_qubit_declaration.qasm) |
+| 02 | Second Quantum Program – Qubit Measurement | [Code](./Day-02/02_qubit_measurement.qasm) |
+
+## 📸 Practical Execution Screenshots
+
+| Day | Program | Screenshot |
+|-----|---------|------------|
+| 02 | Qubit Declaration | [View](./Day-02/program%201%20screenshot.png) |
+| 02 | Qubit Measurement | [View](./Day-02/program%202%20screenshot.png) |
+
+## 📑 Presentation Assignments
+
+| Day | Presentation | Resource |
+|-----|--------------|----------|
+| 01 | Evolution of Quantum Computing | [View PPT](./Day-01/Evolution_of_Quantum_Computing.pptx) |
+| 02 | Quantum Cryptography | [View PPT](./Day-02/Quantum_Cryptography.pptx) |
 
 ## 🛠️ Tools and Technologies
 
-The following tools and technologies will be explored
-throughout the training:
+The following tools and technologies are being used or will be explored throughout the training:
 
 - Python
+- NumPy
 - Qiskit
+- OpenQASM 3.0
 - IBM Quantum Platform
 - Jupyter Notebook
 - Quantum Simulators
@@ -65,15 +92,16 @@ throughout the training:
 - Comprehensive training notes
 - Presentation assignments
 - Hands-on practicals
+- Python notebooks
 - Quantum programming exercises
+- Practical execution screenshots
 - Projects
 
 ## 📖 Training Notes
 
 [Quantum Computing Notes](./Quantum%20Computing%20Notes.docx)
 
-This document will be continuously updated throughout
-the training.
+This document will be continuously updated throughout the training and will serve as a comprehensive reference for the concepts learned during the internship.
 
 ## 🙏 Acknowledgements
 
@@ -85,11 +113,14 @@ the training.
 
 **Training Started:** 03 December 2026
 
-**Duration:** 4 Months
+**Training Days Documented:** 2
+
+**Modules Completed:** 2 out of 18
+
+**Last Updated:** 04 December 2026
 
 **Status:** In Progress
 
 ---
 
-Learning, experimenting and exploring the world of
-Quantum Computing — one day at a time.
+Learning, experimenting and exploring the world of Quantum Computing — one day at a time.
