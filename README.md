@@ -2,8 +2,6 @@
 
 Welcome to my Quantum Computing learning journey!
 
-This repository documents my four-month Quantum Computing internship at GMR Institute of Technology (GMRIT), with training provided by TechBucks.
-
 Through this repository, I will be documenting my daily learning, theoretical concepts, hands-on practicals, assignments and projects.
 
 ## 🎯 Learning Objectives
@@ -100,23 +98,12 @@ The following tools and technologies are being used or will be explored througho
 - Practical execution screenshots
 - Projects
 
-## 📖 Training Notes
+## 📖 Notes
 
 [Quantum Computing Notes](./Quantum%20Computing%20Notes.docx)
 
-This document will be continuously updated throughout the training and will serve as a comprehensive reference for the concepts learned during the internship.
-
-## 🙏 Acknowledgements
-
-- GMR Institute of Technology (GMRIT)
-- TechBucks
-- Suhel Shaik — Trainer
 
 ## 🚀 Current Status
-
-**Training Started:** 03 December 2026
-
-**Training Days Documented:** 3
 
 **Modules Completed:** 5 out of 18
 
