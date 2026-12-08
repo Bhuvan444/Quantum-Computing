@@ -19,9 +19,9 @@ Through this repository, I will be documenting my daily learning, theoretical co
 
 - [x] 01. Introduction to Quantum Computing
 - [x] 02. Mathematics for Quantum Computing
-- [ ] 03. Quantum Physics Fundamentals
-- [ ] 04. Qubits, Superposition and Entanglement
-- [ ] 05. Quantum Gates and Circuits
+- [x] 03. Quantum Physics Fundamentals
+- [x] 04. Qubits, Superposition and Entanglement
+- [x] 05. Quantum Gates and Circuits
 - [ ] 06. Python and Quantum Programming using Qiskit
 - [ ] 07. Quantum Simulators and Cloud Platforms
 - [ ] 08. Quantum Algorithms
@@ -38,11 +38,11 @@ Through this repository, I will be documenting my daily learning, theoretical co
 
 ## 📊 Training Progress
 
-**Modules Completed:** 2 / 18
+**Modules Completed:** 5 / 18
 
-**Curriculum Progress:** 11.11%
+**Curriculum Progress:** 27.78%
 
-`██░░░░░░░░░░░░░░░░` 11.11%
+`█████░░░░░░░░░░░░░` 27.78%
 
 ## 📅 Daily Learning Progress
 
@@ -50,6 +50,7 @@ Through this repository, I will be documenting my daily learning, theoretical co
 |-----|------|-------|----------|
 | 01 | 03 Dec 2026 | Introduction to Quantum Computing | [View](./Day-01/) |
 | 02 | 04 Dec 2026 | Mathematics for Quantum Computing | [View](./Day-02/) |
+| 05 | 08 Dec 2026 | Quantum Gates and Circuits | [View](./Day-05/) |
 
 ## 💻 Hands-on Practicals
 
@@ -58,6 +59,8 @@ Through this repository, I will be documenting my daily learning, theoretical co
 | 02 | Mathematics using Python and NumPy | [Notebook](./Day-02/Mathematics%20for%20Quantum%20Computing.ipynb) |
 | 02 | First Quantum Program – Qubit Declaration | [Code](./Day-02/01_qubit_declaration.qasm) |
 | 02 | Second Quantum Program – Qubit Measurement | [Code](./Day-02/02_qubit_measurement.qasm) |
+
+| 05 | Quantum Gates and Circuits – 13 OpenQASM programs | [View](./Day-05/) |
 
 ## 📸 Practical Execution Screenshots
 
@@ -113,11 +116,11 @@ This document will be continuously updated throughout the training and will serv
 
 **Training Started:** 03 December 2026
 
-**Training Days Documented:** 2
+**Training Days Documented:** 3
 
-**Modules Completed:** 2 out of 18
+**Modules Completed:** 5 out of 18
 
-**Last Updated:** 04 December 2026
+**Last Updated:** 08 December 2026
 
 **Status:** In Progress
 
