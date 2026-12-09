@@ -40,6 +40,10 @@ Through this repository, I will be documenting my daily learning, theoretical co
 
 **Curriculum Progress:** 27.78%
 
+**Training Days Documented:** 6
+
+Day 06 reinforced Module 05 through practical challenges; Module 06 (Python and Quantum Programming using Qiskit) remains pending.
+
 `█████░░░░░░░░░░░░░` 27.78%
 
 ## 📅 Daily Learning Progress
@@ -51,6 +55,7 @@ Through this repository, I will be documenting my daily learning, theoretical co
 | 03 | 05 Dec 2026 | Quantum Physics Fundamentals | [View](./Day-03/) |
 | 04 | — | Qubits, Superposition and Entanglement · Qubit from an Atom | [View](./Day-04/) |
 | 05 | 08 Dec 2026 | Quantum Gates and Circuits | [View](./Day-05/) |
+| 06 | 09 Dec 2026 | Quantum Gates and Circuits – 25 Hands-on Challenges (Module 05 reinforcement) | [View](./Day-06/) |
 
 ## 💻 Hands-on Practicals
 
@@ -63,6 +68,7 @@ Through this repository, I will be documenting my daily learning, theoretical co
 | 03 | Five quantum physics exercises | [Notebook](./Day-03/physics_practicals.ipynb) |
 | 04 | Six Composer exercises | [View](./Day-04/) |
 | 05 | Quantum Gates and Circuits – 13 OpenQASM programs | [View](./Day-05/) |
+| 06 | 25 task-based OpenQASM circuit challenges | [View](./Day-06/#hands-on-practicals) |
 
 ## 📸 Practical Execution Screenshots
 
@@ -70,6 +76,7 @@ Through this repository, I will be documenting my daily learning, theoretical co
 |-----|---------|------------|
 | 02 | Qubit Declaration | [View](./Day-02/program%201%20screenshot.png) |
 | 02 | Qubit Measurement | [View](./Day-02/program%202%20screenshot.png) |
+| 06 | 25 circuit challenge screenshots | [View](./Day-06/Screenshots/) |
 
 ## 📑 Presentation Assignments
 
