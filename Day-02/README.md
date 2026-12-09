@@ -66,4 +66,4 @@ We started working with OpenQASM 3.0 and executed our first basic quantum progra
 
 ## Resources
 
-The Python notebook and practical execution screenshots will be added to this folder.
+[Module 2 notes](Module2_Mathematics_for_Quantum_Computing.pdf) · [Six NumPy practicals](Mathematics%20for%20Quantum%20Computing.ipynb) · [Declaration screenshot](program%201%20screenshot.png) · [Measurement screenshot](program%202%20screenshot.png)

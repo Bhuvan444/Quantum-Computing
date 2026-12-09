@@ -44,12 +44,14 @@ applications and current industry ecosystem.
 - D-Wave
 - Xanadu
 
-## Hands-on Practicals Planned
+## Hands-on Practicals
 
-- Exploring the IBM Quantum Platform
-- Exploring quantum hardware architectures
-- Classical bits and probability using Python
-- Creating a basic quantum circuit
+[Module 1 slides](Module1_Introduction_to_Quantum_Computing.pptx), slides 13–16.
+
+1. Explore the IBM Quantum dashboard. Record a backend, its qubit count and queue at the time of your visit. Compare the Composer histogram with the [Hadamard circuit](../Day-05/04_hadamard.qasm).
+2. Compare hardware architectures using slide 14. Record operating temperature, gate speed, qubit count and maturity for each example.
+3. [Classical bits and probability](coin_flips.py) — run with NumPy.
+4. [Basic quantum circuit](basic_circuit.py) — run with Qiskit and Qiskit Aer.
 
 ## Assignment
 
