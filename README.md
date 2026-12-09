@@ -34,56 +34,7 @@ Through this repository, I will be documenting my daily learning, theoretical co
 - [ ] 17. Industry Applications and Research
 - [ ] 18. Capstone Project and Evaluation
 
-## 📊 Training Progress
 
-**Modules Completed:** 5 / 18
-
-**Curriculum Progress:** 27.78%
-
-**Training Days Documented:** 6
-
-Day 06 reinforced Module 05 through practical challenges; Module 06 (Python and Quantum Programming using Qiskit) remains pending.
-
-`█████░░░░░░░░░░░░░` 27.78%
-
-## 📅 Daily Learning Progress
-
-| Day | Date | Topic | Learning |
-|-----|------|-------|----------|
-| 01 | 03 Dec 2026 | Introduction to Quantum Computing | [View](./Day-01/) |
-| 02 | 04 Dec 2026 | Mathematics for Quantum Computing | [View](./Day-02/) |
-| 03 | 05 Dec 2026 | Quantum Physics Fundamentals | [View](./Day-03/) |
-| 04 | — | Qubits, Superposition and Entanglement · Qubit from an Atom | [View](./Day-04/) |
-| 05 | 08 Dec 2026 | Quantum Gates and Circuits | [View](./Day-05/) |
-| 06 | 09 Dec 2026 | Quantum Gates and Circuits – 25 Hands-on Challenges (Module 05 reinforcement) | [View](./Day-06/) |
-
-## 💻 Hands-on Practicals
-
-| Day | Practical | Resource |
-|-----|-----------|----------|
-| 01 | Platform, hardware, classical probability and a basic circuit | [View](./Day-01/#hands-on-practicals) |
-| 02 | Mathematics using Python and NumPy | [Notebook](./Day-02/Mathematics%20for%20Quantum%20Computing.ipynb) |
-| 02 | First Quantum Program – Qubit Declaration | [Code](./Day-02/01_qubit_declaration.qasm) |
-| 02 | Second Quantum Program – Qubit Measurement | [Code](./Day-02/02_qubit_measurement.qasm) |
-| 03 | Five quantum physics exercises | [Notebook](./Day-03/physics_practicals.ipynb) |
-| 04 | Six Composer exercises | [View](./Day-04/) |
-| 05 | Quantum Gates and Circuits – 13 OpenQASM programs | [View](./Day-05/) |
-| 06 | 25 task-based OpenQASM circuit challenges | [View](./Day-06/#hands-on-practicals) |
-
-## 📸 Practical Execution Screenshots
-
-| Day | Program | Screenshot |
-|-----|---------|------------|
-| 02 | Qubit Declaration | [View](./Day-02/program%201%20screenshot.png) |
-| 02 | Qubit Measurement | [View](./Day-02/program%202%20screenshot.png) |
-| 06 | 25 circuit challenge screenshots | [View](./Day-06/Screenshots/) |
-
-## 📑 Presentation Assignments
-
-| Day | Presentation | Resource |
-|-----|--------------|----------|
-| 01 | Evolution of Quantum Computing | [View PPT](./Day-01/Evolution_of_Quantum_Computing.pptx) |
-| 02 | Quantum Cryptography | [View PPT](./Day-02/Quantum_Cryptography.pptx) |
 
 ## 🛠️ Tools and Technologies
 
@@ -109,19 +60,5 @@ The following tools and technologies are being used or will be explored througho
 - Practical execution screenshots
 - Projects
 
-## 📖 Notes
-
-[Quantum Computing Notes](./Quantum%20Computing%20Notes.docx)
 
 
-## 🚀 Current Status
-
-**Modules Completed:** 5 out of 18
-
-**Last Updated:** 09 December 2026
-
-**Status:** In Progress
-
----
-
-Learning, experimenting and exploring the world of Quantum Computing — one day at a time.
